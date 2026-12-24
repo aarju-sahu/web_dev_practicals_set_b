@@ -1,8 +1,9 @@
 # Web Development Laboratory – Set B
 
-**Course:** Web Development: HTML, CSS, and JavaScript (RU-100-01-00002-V2)
-**University:** Rungta International Skills University, Bhilai
-**Student:** _Your Name_ | **Roll No.:** _Your Roll No._
+**Course:** Web Development: HTML, CSS, and JavaScript (RU-100-01-00002-V2)  
+**University:** Rungta International Skills University, Bhilai  
+**Student:** Aarju Sahu  
+**ERP:** RU-26-02209
 
 This repository contains all five unit-wise practicals as separate files, plus a home page (`index.html`) linking to each one.
 
