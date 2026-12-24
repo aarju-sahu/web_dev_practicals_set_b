@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f0f4f8;
+  color: #222;
+}
+
+header {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: #ffffff;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Pseudo-class: change link appearance on hover */
+nav a:hover {
+  color: #facc15;
+  text-decoration: underline;
+}
+
+main {
+  display: flex;              /* Flexbox layout */
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 30px;
+  justify-content: center;
+}
+
+.course {
+  width: 30%;
+  min-width: 250px;
+  padding: 20px;
+  margin: 10px;
+  background-color: #ffffff;
+  border: 2px solid #1e3a8a;
+  border-radius: 10px;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+/* Pseudo-class: change section appearance on hover */
+.course:hover {
+  background-color: #dbeafe;
+  transform: translateY(-6px);
+}
+
+.course h2 {
+  color: #1e3a8a;
+  font-size: 22px;
+}
+
+footer {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Media query for mobile screens */
+@media (max-width: 600px) {
+  main {
+    flex-direction: column;
+    padding: 10px;
+  }
+  .course {
+    width: 100%;
+    margin: 5px 0;
+  }
+  header h1 {
+    font-size: 20px;
+  }
+}
